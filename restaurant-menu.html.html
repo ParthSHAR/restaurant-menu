@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xtreme Diner</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf0;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            background-color: #ff6347;
+            color: white;
+            padding: 20px 10px;
+        }
+
+        #header-img {
+            width: 150px;
+            border-radius: 50%;
+        }
+
+        nav {
+            margin-top: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        article {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            background-color: #fff;
+            display: flex;
+            align-items: center;
+        }
+
+        article img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            margin-right: 15px;
+        }
+
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+        }
+
+        input, textarea {
+            margin-bottom: 10px;
+            padding: 8px;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        input[type="number"] {
+            width: 60px;
+        }
+
+        input[type="submit"] {
+            background-color: #ff6347;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <img id="header-img" src="https://images.vexels.com/media/users/3/172815/list/77674bc8143d83fb2f36d4a2012181d6-restaurant-logo-design.jpg" alt="Restaurant Logo">
+        <h1>Xtreme Diner</h1>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#order-form">Order Form</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2>Menu</h2>
+
+            <article>
+                <img src="https://thespiceway.com/cdn/shop/files/Signature_Savory_Classic_Burger.jpg?v=1712161801" alt="Classic Burger">
+                <div>
+                    <h3>Classic Burger</h3>
+                    <p>Juicy grilled beef patty topped with cheese, lettuce, and tomato.<br><br><em>$8.99</em></p>
+                </div>
+            </article>
+
+            <article>
+                <img src="https://mojo.generalmills.com/api/public/content/iD9XDP4qRGCvhuXE9QVkxg_gmi_hi_res_jpeg.jpeg?v=ce3e36a9&t=eae6004af7d84bc5a9fa522ac84b14a8" alt="Pepperoni Pizza">
+                <div>
+                    <h3>Pepperoni Pizza</h3>
+                    <p>Thin crust pizza with spicy pepperoni and mozzarella.<br><br><em>$12.49</em></p>
+                </div>
+            </article>
+
+            <article>
+                <img src="https://5.imimg.com/data5/SELLER/Default/2024/5/416116214/ZW/QX/PC/132900754/chocolava-cake-500x500.jpeg" alt="Choco Lava Cake">
+                <div>
+                    <h3>Choco Lava Cake</h3>
+                    <p>Warm molten chocolate cake served with vanilla ice cream.<br><br><em>$6.50</em></p>
+                </div>
+            </article>
+        </section>
+
+        <!-- Order Form Section -->
+        <section id="order-form">
+          <h2>Order Form</h2>
+            <h3>Place Your Order...</h3>
+            <form>
+                <!-- Quantity Inputs -->
+                <label for="burger">Classic Burger (Qty):</label>
+                <input type="number" id="burger" name="burger" min="0" value="0" required>
+
+                <label for="pizza">Pepperoni Pizza (Qty):</label>
+                <input type="number" id="pizza" name="pizza" min="0" value="0" required>
+
+                <label for="cake">Choco Lava Cake (Qty):</label>
+                <input type="number" id="cake" name="cake" min="0" value="0" required>
+
+                <!-- Add-ons -->
+                <h3>Add-ons</h3>
+                <label><input type="checkbox" name="extra_cheese"> Extra Cheese (+$1)</label>
+                <label><input type="checkbox" name="fries"> French Fries (+$2)</label>
+                <label><input type="checkbox" name="drink"> Soft Drink (+$1.50)</label>
+
+                <!-- Sides -->
+                <h3>Choose Your Side</h3>
+                <label><input type="radio" name="side" value="salad"> Side Salad</label>
+                <label><input type="radio" name="side" value="soup"> Soup</label>
+                <label><input type="radio" name="side" value="none" checked> None</label>
+
+                <!-- Special Requests -->
+                <label for="requests"><h3>Special Requests:</h3></label>
+                <textarea id="requests" name="requests" rows="4" placeholder="Any special instructions?"></textarea><br>
+
+                <!-- Submit -->
+                <input type="submit" value="Go To Checkout">
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with 💖 by <strong>Parth Sharma</strong></p>
+    </footer>
+
+</body>
+</html>
